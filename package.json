@@ -21,6 +21,9 @@
   "engines": {
     "node": ">=22.22.0"
   },
+  "overrides": {
+    "glob": "^14.0.6"
+  },
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
